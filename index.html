@@ -1,0 +1,68 @@
+<!Doctype html>
+<html>
+	<head>
+		<title>
+			Webpage
+		</title>
+		<meta charset="UTF-8"/>
+		<meta name="Description" content="This is a single web page"/>
+		<meta name="Author" content="Vaishnavi Didewar"/>
+		<meta name="Keywords" content="HTML, CSS"/>
+		<meta http-equiv="refresh" content=""/>
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+		<style>
+			.h2-one{
+				margin:1cm 0% 0% 0%;
+			}
+			h2{
+				border:1px solid black; 
+				width:3cm; 
+				height:1cm; 
+				margin:0%;
+			}
+		</style>
+	</head>
+	<body>
+		<input type="text" placeholder="Number" id="num-one"/>
+		<input type="text" placeholder="Power" id="num-two"/>
+		<button type="button" onclick="table()">click here</button>
+		<h2 id="see1" class="h2-one"></h2>
+		<h2 id="see2"></h2>
+		<h2 id="see3"></h2>
+		<h2 id="see4"></h2>
+		<h2 id="see5"></h2>
+		<h2 id="see6"></h2>
+		<h2 id="see7"></h2>
+		<h2 id="see8"></h2>
+		<h2 id="see9"></h2>
+		<h2 id="see10"></h2>
+		<script>
+			var a = document.getElementById("num-one");
+			var d = document.getElementById("num-two");
+			
+				function table(){
+					var b = Number(a.value) ** Number(d.value);
+					document.getElementById('see1').innerHTML = b;
+					let c = b * 2;
+					document.getElementById('see2').innerHTML = c;
+					c = b * 3;
+					document.getElementById('see3').innerHTML = c;
+					c = b * 4;
+					document.getElementById('see4').innerHTML = c;
+					c = b * 5;
+					document.getElementById('see5').innerHTML = c;
+					c = b * 6;
+					document.getElementById('see6').innerHTML = c;
+					c = b * 7;
+					document.getElementById('see7').innerHTML = c;
+					c = b * 8;
+					document.getElementById('see8').innerHTML = c;
+					c = b * 9;
+					document.getElementById('see9').innerHTML = c;
+					c = b * 10;
+					document.getElementById('see10').innerHTML = c;
+				}
+		
+		</script>
+	</body>
+</html>
